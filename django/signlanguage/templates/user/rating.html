@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>rating</title>
+
+    <style>
+/* --------------------------------------
+   GLOBAL RESET
+----------------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #F1F2F6;
+    color: #1E272E;
+    padding: 25px;
+}
+
+/* --------------------------------------
+   HEADINGS
+----------------------------------------- */
+h1 {
+    color: #0A3D62;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* --------------------------------------
+   RATING STARS
+----------------------------------------- */
+.star-rating {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 40px;
+    cursor: pointer;
+    margin: 20px 0;
+}
+
+.star {
+    color: #D3D3D3;
+    transition: 0.2s;
+}
+
+.star.selected,
+.star:hover,
+.star:hover ~ .star {
+    color: #FFD700;
+}
+
+/* --------------------------------------
+   SUBMIT BUTTON
+----------------------------------------- */
+button {
+    display: block;
+    margin: auto;
+    padding: 10px 20px;
+    background: #0A3D62;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #3C6382;
+}
+
+    </style>
+</head>
+
+<body>
+
+<h1>Rate Us</h1>
+
+<form method="post">
+    {% csrf_token %}
+
+    <!-- ⭐ Hidden input to store rating value -->
+    <input type="hidden" name="Rating" id="rating-value">
+
+    <!-- ⭐ Stars Input -->
+    <div class="star-rating">
+        <span class="star" data-value="1">★</span>
+        <span class="star" data-value="2">★</span>
+        <span class="star" data-value="3">★</span>
+        <span class="star" data-value="4">★</span>
+        <span class="star" data-value="5">★</span>
+    </div>
+
+    <button type="submit">Submit</button>
+</form>
+
+<!-- ⭐ JavaScript: Handles selecting the star rating -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const stars = document.querySelectorAll(".star");
+    const ratingInput = document.getElementById("rating-value");
+
+    stars.forEach(star => {
+        star.addEventListener("click", function () {
+            let value = this.getAttribute("data-value");
+            ratingInput.value = value;
+
+            // Highlight stars up to selected one
+            stars.forEach(s => s.classList.remove("selected"));
+            for (let i = 0; i < value; i++) {
+                stars[i].classList.add("selected");
+            }
+        });
+    });
+});
+</script>
+
+</body>
+</html>

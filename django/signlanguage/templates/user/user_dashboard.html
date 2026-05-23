@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>User Dashboard</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #81abbd ;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 220px;
+      height: 100vh;
+      background: #777789;
+      color: rgb(9, 11, 9);
+      position: fixed;
+      left: 0;
+      top: 0;
+      padding-top: 30px;
+    }
+
+    .sidebar h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 20px;
+    }
+
+    .sidebar a {
+      display: block;
+      padding: 12px 20px;
+      color: #f1f1f1;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    .sidebar a:hover {
+      background: #444;
+    }
+
+    /* Main content */
+    .main {
+      margin-left: 220px;
+      padding: 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    header p {
+      margin: 5px 0 20px 0;
+      color: #555;
+    }
+  </style>
+
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>User Dashboard</h2>
+    <a href="/Sendcomplaint"><i class="fa-solid fa-comment"></i>Complaints</a>
+    <a href="/viewfeedbacks"><i class="fa-regular fa-comment"></i>Feedback</a>
+    <a href="isl/"><i class="fa-regular fa-comment"></i>ISL</a>
+    <a href="sign_animation"><i class="fa-regular fa-comment"></i>Animation</a>
+    <a href="/Sendrating"><i class="fa-solid fa-star fa-sm" style="color: #FFD43B;"></i>Ratings</a>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+    <header>
+      <h1>User Dashboard</h1>
+      <p>Sign Language Recognition System</p>
+    </header>
+  </div>
+
+</body>
+</html>

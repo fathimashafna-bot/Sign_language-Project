@@ -1,0 +1,105 @@
+    body{
+        margin: 0;
+        padding: 0;
+        background-color: rgba(77, 77, 81, 0.975);
+        
+    }
+    .div1{
+        width:  350px;
+        margin: 200px auto;
+        background:white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgb(0, 1, 2);
+        height: 300px;
+        
+    }
+    h2{
+       margin-left: 75px;
+       font-size: x-large;
+       margin-top: 50px;
+       
+    }
+    form{
+        margin-left: 60px;
+    }
+    button{
+        width: 80px;
+        padding: 5px;
+        background: rgb(25, 38, 50);
+        color: rgb(243, 245, 247);
+        border: none;
+        border-radius: 10px;
+        font-size: 17px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 0.3s ease;
+        margin-left: 70px;
+        margin-bottom: 20px;
+    }
+    input{
+            padding: 5px;
+            border-radius: 5px;
+        }
+
+    a{margin-left: 85px;
+        }
+    /* -----------------------------
+   TABLE STYLES
+--------------------------------*/
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+table thead {
+    background: #0d47a1;
+    color: #fff;
+}
+
+table th, table td {
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    font-size: 15px;
+}
+
+table tr:nth-child(even) {
+    background: #f5f7ff;
+}
+
+table tr:hover {
+    background: #e8f0ff;
+}
+
+/* round top border for header */
+table th:first-child {
+    border-top-left-radius: 10px;
+}
+
+table th:last-child {
+    border-top-right-radius: 10px;
+}
+
+/* -----------------------------
+   RESPONSIVE TABLE
+--------------------------------*/
+.table-wrapper {
+    overflow-x: auto;
+    margin: 20px 0;
+}
+
+/* Scrollbar styling */
+.table-wrapper::-webkit-scrollbar {
+    height: 8px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb {
+    background: #b0bec5;
+    border-radius: 8px;
+}
